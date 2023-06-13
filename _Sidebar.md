@@ -1,5 +1,5 @@
 # Table of Contents
-* [Home][home]
+## [Home][home]
 * [Single-Shunt Current Reconstruction][SingleShunt]
 * [Clarke and Park Transforms][ClarkeAndPark]
 * [Rotor Angle Tracking][RotorAngle]
