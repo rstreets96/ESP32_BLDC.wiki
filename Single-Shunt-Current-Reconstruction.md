@@ -3,7 +3,8 @@ Single-Shunt current reconstruction is the use of one current shunt resistor on 
 current measurements. Since we know the state of the gates in our inverter circuit, we can determine the current in 
 each phase. Figure 1 shows an example state below.
 
-![SingleShunt1 Image](/Images/SingleShunt1.PNG)
+
+![SingleShunt1 Image](https://github.com/rstreets96/ESP32_BLDC/blob/main/Images/SingleShunt1.PNG)
 #### Figure 1. Positive A Switching State [\(Source\)](https://www.ti.com/lit/an/spract7/spract7.pdf?ts=1683678738002)
 
 
