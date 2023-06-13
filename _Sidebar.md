@@ -1,8 +1,8 @@
 # Table of Contents
 ## [Home][home]
-* [Single-Shunt Current Reconstruction][SingleShunt]
-* [Clarke and Park Transforms][ClarkeAndPark]
-* [Rotor Angle Tracking][RotorAngle]
+## [Single-Shunt Current Reconstruction][SingleShunt]
+## [Clarke and Park Transforms][ClarkeAndPark]
+## [Rotor Angle Tracking][RotorAngle]
 
 
 [home]: https://github.com/rstreets96/ESP32_BLDC/wiki
