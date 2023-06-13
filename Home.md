@@ -1,0 +1,1 @@
+Hello! I made this project to showcase a bit of what I've learned throughout my career, and maybe build my knowledge of FOC motor control along the way. In this wiki you'll find an in depth explanation of the motor control process as I understand it!
